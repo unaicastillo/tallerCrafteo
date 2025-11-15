@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller de Crafteo Mágico</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1>🔮 Taller de Crafteo Mágico</h1>
+
+    <div class="container">
+
+        <section id="inventario">
+            <h2>Inventario</h2>
+            <div class="item metal" draggable="true" id="item-metal-1">Hierro</div>
+            <div class="item metal" draggable="true" id="item-metal-2">Hierro</div>
+            <div class="item metal" draggable="true" id="item-metal-3">Hierro</div>
+            <div class="item madera" draggable="true" id="item-madera-1">Madera</div>
+            <div class="item madera" draggable="true" id="item-madera-2">Madera</div>
+            <div class="item madera" draggable="true" id="item-madera-3">Madera</div>
+            <div class="item polvora" draggable="true" id="item-polvora-1">Pólvora</div>
+            <div class="item polvora" draggable="true" id="item-polvora-2">Pólvora</div>
+            <div class="item polvora" draggable="true" id="item-polvora-3">Pólvora</div>
+        </section>
+
+        <section id="almacen">
+            <h2>Almacén</h2>
+            <div class="drop-slot metal" id="slot-metal">
+                <span>La forja</span>
+            </div>
+            <div class="drop-slot madera" id="slot-madera">
+                <span>Banco de carpintero</span>
+            </div>
+            <div class="drop-slot polvora" id="slot-polvora">
+                <span>Mesa de alquimia</span>
+            </div>
+        </section>
+
+        <section id="contador">
+            <h2>Materiales</h2>
+            <ul>
+                <li>Lingotes de Hierro: <span id="metal-count">0</span></li>
+                <li>Flechas: <span id="madera-count">0</span></li>
+                <li>Bombas: <span id="polvora-count">0</span></li>
+            </ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
